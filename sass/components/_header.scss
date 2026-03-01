@@ -1,0 +1,55 @@
+.logo{
+    color: $lila-brend;
+
+    &__span{
+        color: #fff;
+    }
+}
+
+.header{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;  
+    
+    
+    &__nav{
+        display: flex;
+        flex-direction: row;
+        gap: 32px;
+    }
+
+    &__item{
+            color: #fff;
+            text-decoration: none;
+        }
+}
+
+@media (min-width: 576px) and (max-width: 1023px) {
+    .logo{
+    color: $lila-brend;
+
+    &__span{
+        color: #fff;
+    }
+}
+
+.header{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;  
+    
+    
+    &__nav{
+        display: flex;
+        flex-direction: row;
+        gap: 12px;
+    }
+
+    &__item{
+            color: #fff;
+            text-decoration: none;
+        }
+}
+}

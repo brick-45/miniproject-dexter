@@ -1,0 +1,14 @@
+.yourTicket{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 120px;
+
+    &__ticket{
+        background-color: #1d1d1d;
+        display: flex;
+        flex-direction: row;
+
+        
+    }
+}
