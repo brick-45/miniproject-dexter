@@ -6,6 +6,7 @@
     background: radial-gradient(circle,rgb(30, 30, 30) 0%, rgb(14, 14, 14) 76%, rgb(14, 14, 14) 100%);
     padding: 120px 0px;
     gap: 12px;
+    border: solid 1px white; 
 
     &__title{
         font-size: 86px;
@@ -29,7 +30,7 @@
     }
 }
 
-@media (min-width: 576px) and (max-width: 1023px) {
+@media (min-width: 320px) and (max-width: 1023px) {
     .hero{
     display: flex;
     flex-direction: column;
